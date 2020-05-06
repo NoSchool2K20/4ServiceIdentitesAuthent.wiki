@@ -7,14 +7,14 @@
 ### Sommaire
 1. Introduction  
 2. Bilan Projet  
-3. La gestion des erreurs sur les routes API  
-4. Qualité du projet  
+3. Qualité du projet  
 _A. Gestion de projet  
 __a. Pilotage  
 __b. Gestion des risques  
 _B. Réalisation logicielle  
 __a. Typage  
 __b. Tests d'acceptations  
+__c. La gestion des erreurs sur les routes API  
 _C. Intégration  
 __a. Tests d'intégration  
 __b. Documentations d'API  
