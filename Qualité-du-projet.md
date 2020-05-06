@@ -30,13 +30,16 @@ Voici une liste regroupant l’ensemble des tests d’acceptations :
 * Réception du message RabbitMQ concernant la création d’un utilisateur : 5
 * Réception du message RabbitMQ concernant la demande d’élévation de privilège : 5
 * Réception du message RabbitMQ concernant l’approbation d’une élévation de privilège par un administrateur : 5
-* Vérification de la validité du token en utilisant une route fournie par notre API : 2
+* Vérification de la validité du token en utilisant une route fournie par notre API : 2  
+  
+_à la fin de chaque ligne, le ou les numéros correspondent aux équipes concernées par le test d'acceptation_
+
 ## La gestion des erreurs dans notre API 
 1/ La création d’un utilisateur :  
 Si l’email est déjà utilisé, renvoie une erreur.  
 Si le pseudo est déjà utilisé, renvoie une erreur.  
 Le rôle nouveau est par défaut attribué à nouvel utilisateur.
-    
+  
 2/ La route pour se connecter et qui renvoie le user:  
 RAS  
   
