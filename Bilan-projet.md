@@ -24,3 +24,5 @@ Nos objectifs :
 * Tests d’intégrations sur le Back-end
 * Élaboration des tests d’acceptations
 * Validation des tests d’acceptations
+
+**L'ensemble des objectifs ont été atteints.**
