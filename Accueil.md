@@ -10,20 +10,20 @@
 3. La gestion des erreurs sur les routes API  
 4. Qualité du projet  
   A. Gestion de projet  
-    a. Pilotage  
-    b. Gestion des risques  
+       a. Pilotage  
+       b. Gestion des risques  
   B. Réalisation logicielle  
-    a. Typage  
-    b. Tests d'acceptations  
+       a. Typage  
+       b. Tests d'acceptations  
   C. Intégration  
-    a. Tests d'intégration  
-    b. Documentations d'API  
-    c. Documentations d'intégration de composants  
-       1) Présentation et intégration de composants  
-       2) Documentation fonctionnelle  
-       3) Documentation technique  
+       a. Tests d'intégration  
+       b. Documentations d'API  
+       c. Documentations d'intégration de composants  
+          1) Présentation et intégration de composants  
+          2) Documentation fonctionnelle  
+          3) Documentation technique  
   D. Exploitation  
-    a. CI/CD  
-    b. PaaS  
-    c. Environnement immuable  
-    d. Tests  
+       a. CI/CD  
+       b. PaaS  
+       c. Environnement immuable  
+       d. Tests  
