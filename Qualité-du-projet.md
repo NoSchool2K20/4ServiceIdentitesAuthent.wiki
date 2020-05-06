@@ -34,7 +34,7 @@ Voici une liste regroupant l’ensemble des tests d’acceptations :
 
 # Intégration
 ## Tests d'intégration
-A l’instar des tests unitaires, les tests d’intégration ont eu une importance capitale dans l’élaboration de notre service et pour valider sa mise en production. En effet, il est primordial d’avoir un système qui est était testé sur une base simulée de donnée. En ayant procéder à ces tests, nous avons pu vérifier et prouver que notre API répondait convenablement aux exigences fixées par la DSI. 
+Les tests d’intégration ont eu une importance capitale dans l’élaboration de notre service afin de valider sa mise en production. En effet, il est primordial d’avoir un système qui est était testé sur une base simulée de donnée. En ayant procéder à ces tests, nous avons pu vérifier et prouver que notre API répondait convenablement aux exigences fixées par la DSI. Ces tests ont été élaboré via Postman et la collection est disponible dans le projet.
 
 ## Documentations d'API
 Une documentation concernant l’API a été écrite dans le document en lien ci-dessous :  https://docs.google.com/document/d/1RtXP-iGbC9m0RPIqnh8qYKQEo2ZkFY4743cshe6VAck/edit  
